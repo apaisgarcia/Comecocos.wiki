@@ -16,14 +16,18 @@ Desde el menú puedes acceder a la **información del Navegador**
 
 ## El Juego
 
+En el juego puedes encontrar:
+* Pacman
+* comida (cerezas y bolitas)
+* rocas
 
 ![imagen](https://user-images.githubusercontent.com/71660964/108636248-67bee180-7484-11eb-9c4f-6e658bcdf957.png)
 
-* Las cerezas -> valor 10 puntos
+* Las cerezas -> _**valor 10 puntos**_
 
 ![imagen](https://user-images.githubusercontent.com/71660964/108636284-9937ad00-7484-11eb-873f-c70043bfa259.png)
 
-* La comida -> valor 5 puntos
+* La comida -> _**valor 5 puntos**_
 
 ![imagen](https://user-images.githubusercontent.com/71660964/108636299-a359ab80-7484-11eb-8ff5-6c68bfcc1a04.png)
 
