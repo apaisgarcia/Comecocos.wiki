@@ -31,7 +31,7 @@ En el juego puedes encontrar:
 
 ![imagen](https://user-images.githubusercontent.com/71660964/108636299-a359ab80-7484-11eb-8ff5-6c68bfcc1a04.png)
 
-##· Imagen del Juego
+## Imagen del Juego
 
 * Imagen del Pacman
 
