@@ -5,11 +5,13 @@
 ![imagen](https://user-images.githubusercontent.com/71660964/108636206-1282d000-7484-11eb-985f-ad685bdd030f.png)
 
 
-
-Desde el menú puedes acceder a la información del Navegador
+Desde el menú puedes acceder a la **información del Navegador**
 
 ![imagen](https://user-images.githubusercontent.com/71660964/108636225-35ad7f80-7484-11eb-82c9-f156b1d6f225.png)
 
+**Información autor**
+
+![imagen](https://user-images.githubusercontent.com/71660964/108636822-0dc01b00-7488-11eb-9fb1-dfc4855bf5db.png)
 
 
 ## El Juego
@@ -29,6 +31,7 @@ Desde el menú puedes acceder a la información del Navegador
 
 * Imagen del Pacman
 
+![imagen](https://user-images.githubusercontent.com/71660964/108636541-3fd07d80-7486-11eb-9519-332c954c39a5.png)
 
 
 * Imagen de las rocas
@@ -40,6 +43,10 @@ Desde el menú puedes acceder a la información del Navegador
 *  las vidas que te quedan
 
 ![imagen](https://user-images.githubusercontent.com/71660964/108636214-22021900-7484-11eb-91e2-fbded363bf64.png)
+
+
+* derrota final y puntos
+![imagen](https://user-images.githubusercontent.com/71660964/108636556-5545a780-7486-11eb-8a3e-7a557ccc1c5e.png)
 
 
 
