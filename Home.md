@@ -50,6 +50,7 @@ En el juego puedes encontrar:
 
 
 * derrota final y puntos
+
 ![imagen](https://user-images.githubusercontent.com/71660964/108636556-5545a780-7486-11eb-8a3e-7a557ccc1c5e.png)
 
 
