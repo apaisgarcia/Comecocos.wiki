@@ -51,7 +51,28 @@ En el juego puedes encontrar:
 
 * derrota final y puntos
 
-![imagen](https://user-images.githubusercontent.com/71660964/108636556-5545a780-7486-11eb-8a3e-7a557ccc1c5e.png)
+ ![imagen](https://user-images.githubusercontent.com/71660964/108636556-5545a780-7486-11eb-8a3e-7a557ccc1c5e.png)
+## Normas del Juego :
 
+             Se deberán ulizar las flechas para moverse por la pantalla
+             Dispones de 3 niveles 
+
+            
+                 Dependiendo del nivel tienes más tiempo:</p>
+                *  1: fácil : 40 segundos
+*                  2: medio : 30 segundos
+*                  3: alto : 20 segundos
+            
+
+            Tienes 3 vidas 
+            Puntuación
+            
+                * Comida (bolita) : 5 puntos
+*                 Comida (cereza) : 10 puntos
+               _ Si tienes menos de 3 vidas y comes una cereza tendrás una vida más_
+
+           
+             Deberás crear un Usuario con nivel para jugar
+        
 
 
